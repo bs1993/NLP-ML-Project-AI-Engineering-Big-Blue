@@ -1,0 +1,28 @@
+# ---- Data & models (never commit) ----
+data/*
+!data/.gitkeep
+!data/README.md
+*.csv
+models/*
+!models/.gitkeep
+*.pkl
+*.joblib
+kaggle.json
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# ---- Jupyter ----
+.ipynb_checkpoints/
+
+# ---- Secrets / IDE / OS ----
+.env
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
